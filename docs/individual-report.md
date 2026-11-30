@@ -2,12 +2,12 @@
 
 ### My Contribution
 1. Created all 3 HTML documents that house the Home, CardCollection, and User pages. In additon to this I made the filter and navigation bar for page transversal and filtered searches.
-2. Deployed production app to Render and GCP. This includes making the Cron job used to update prices and cards.
+2. Deployed production app to Render and GCP. This includes making the cron job used to update prices and cards.
 3. Developed backend that communicates with the MongoDB for all card queries and made script to add card database to the database.
 4. Made the Live-camera capture capabilities using Tesseract OCR.
 
 ### Independent Learning
-1. Learned how to create a working Cron job that can automate the updating process.
+1. Learned how to create a working cron job that can automate the updating process.
 2. How to use OCR's to read Images.
 3. The implementation process for user account that contains hashed passwords.
 4. The power of API's. I never realized till using API's the power and versatility they hold.
@@ -83,17 +83,17 @@ I had never worked with APIs before this class so I had only known the definitio
 I learned more about how APIs work and how useful they are for automation and retrieval. The ability to use an entire script with one API was a big help, especially with things like the Frankfurter API for price conversion.
 
 **Experience:**
-I have worked on VMs before but I've never had to use a Cron job with one before. It was a new experience learning how simple it really is to implement a Cron job to automate scripts.
+I have worked on VMs before but I've never had to use a cron job with one before. It was a new experience learning how simple it really is to implement a cron job to automate scripts.
 
 **Reflection:**
-In future development I will definitely be using Cron jobs. When i first started this project I dreaded getting to that part, but I found out how simple it really was. It was/is also a huge contributor to helping my app work.
+In future development I will definitely be using cron jobs. When i first started this project I dreaded getting to that part, but I found out how simple it really was. It was/is also a huge contributor to helping my app work.
 
 
 ## Evidence
 
 My Issues:
 
-[Cron Job Issue](https://github.com/ChickenAlfredo1121/Project-Pok-mon-App/issues/23)
+[cron Job Issue](https://github.com/ChickenAlfredo1121/Project-Pok-mon-App/issues/23)
 
 [Milestones](https://github.com/ChickenAlfredo1121/Project-Pok-mon-App/milestones?state=closed)
 
@@ -120,7 +120,7 @@ My Issues:
 Developed a full-stack web application for Pokémon price charting using a Mongo database, JavaScript backend, and HTML front end, allowing users to identify a card's price with their camera.
 
 ### 30-second Explanation
-This was a class project to practice full-stack development. For my project I created a live camera capture Pokémon price grading app that utilizes Tesseract.js as the OCR, Mongo for the database, and various APIs for cards and price conversion. It also used a Cron job to update prices once a day and cards once a week. It was overall a great experience that helped improve my full-stack development and Agile skills.
+This was a class project to practice full-stack development. For my project I created a live camera capture Pokémon price grading app that utilizes Tesseract.js as the OCR, Mongo for the database, and various APIs for cards and price conversion. It also used a cron job to update prices once a day and cards once a week. It was overall a great experience that helped improve my full-stack development and Agile skills.
 
 ### My role
-I was the lead and sole developer of this project. I created the front-end, back-end, database, VM, Cron job, and all other scripts within to complete this project.
+I was the lead and sole developer of this project. I created the front-end, back-end, database, VM, cron job, and all other scripts within to complete this project.
