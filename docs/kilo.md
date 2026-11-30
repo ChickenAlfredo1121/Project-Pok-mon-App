@@ -63,8 +63,8 @@ Project-Pok-mon-App/
 - TCGDex API, Frankfurter API
 
 ### required env variables
--MONGO_URI: For MongoDB Atlas connection
-NODE_ENV: on deployed server, set to production so login cookies are marked secure
+- MONGO_URI: For MongoDB Atlas connection
+- NODE_ENV: on deployed server, set to production so login cookies are marked secure
 
 ### local setup
 1. Install Node.js
@@ -87,9 +87,6 @@ npm install
  
 ### Deployment
 The app is deployed on a GCP instance that uses pm2 to keep it running on [junior.barrycumbie.com](https://junior.barrycumbie.com/). Render also holds a copy at [project-pok-mon-app.onrender.com](https://project-pok-mon-app.onrender.com).
- 
-### Integration
-
 
 ### Known Limitations
 The known limitations within this app are in two primary areas, camera accuracy and missing information. There is some cards that currently don't have images or prices and the OCR has trouble reading full-art cards at times. 
@@ -98,7 +95,7 @@ The known limitations within this app are in two primary areas, camera accuracy 
 If there were to be work done to improve version 1.0, the next steps would be to find a free solution for missing card information. After that improving the accuracy of the camera capture to finish all known issues.
 
 
-## Integration
+### Integration
 The items integrated are:
 - TCGDex API
 - Frankfurter API
