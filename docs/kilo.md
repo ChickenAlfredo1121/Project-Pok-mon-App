@@ -44,7 +44,8 @@ The primary audience is Pokémon card collectors who would like to know the pric
  
 ``` text 
 Project-Pok-mon-App/
-├─ pages/               
+├─ pages/
+|  ├─ images/             
 │  ├─ Home.html           
 │  ├─ CardCollection.html  
 │  ├─ User.html            
