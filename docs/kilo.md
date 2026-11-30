@@ -40,7 +40,7 @@ The primary audience is Pokémon card collectors who would like to know the pric
 ### Architecture
 
  
-``` txt
+``` text 
 Project-Pok-mon-App/
 ├─ pages/               
 │  ├─ Home.html           
