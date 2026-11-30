@@ -36,7 +36,7 @@ The contents can be found in [individual-report.md](https://github.com/ChickenAl
 ### What it does
 Users takes a photo of their Pokémon card to find the price and add it to their collection. The app finds what the card is using camera capture to return the value in USD.
 
-### users
+### Users
 The primary audience is Pokémon card collectors who would like to know the price of their cards. There can also be visitors that look at prices of cards without logging in to save it to their collection.
  
 ### Architecture
